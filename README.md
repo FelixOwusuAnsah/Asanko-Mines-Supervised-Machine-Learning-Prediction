@@ -2,7 +2,7 @@
 Predictive Modeling Of Workplace Incidents Using Machine Learning: A Case Study Of Asanko Gold Mine.
 
 
-Here’s a fluent, concise summary:
+Project summary:
 
 Workplace safety remains a major concern in mining due to hazardous conditions, heavy machinery use, and unpredictable environments. Despite its economic importance, the industry continues to experience high accident rates, especially in developing regions. This study focuses on Asanko Gold Mine in Ghana and uses machine learning to predict workplace injury severity using safety records from 2020–2025. After cleaning and preparing the data, four models-Decision Tree, Random Forest, SVM, and XGBoost, were trained and evaluated.
 
